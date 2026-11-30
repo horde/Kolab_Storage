@@ -342,7 +342,7 @@ class Horde_Kolab_Storage_Object implements ArrayAccess, Serializable
     public function load($backend_id,
                          Horde_Kolab_Storage_Folder $folder,
                          Horde_Kolab_Storage_Object_Writer $data,
-                         Horde_Mime_Part $structure = null)
+                         ?Horde_Mime_Part $structure = null)
     {
         $this->_folder = $folder->getPath();
         $this->_backend_id = $backend_id;

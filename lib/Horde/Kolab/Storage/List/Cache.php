@@ -406,7 +406,7 @@ class Horde_Kolab_Storage_List_Cache
      *
      * @return NULL
      */
-    public function store(array $folders = null, array $types = null)
+    public function store(?array $folders = null, ?array $types = null)
     {
         $this->_load();
         $this->_data[self::QUERIES] = array();

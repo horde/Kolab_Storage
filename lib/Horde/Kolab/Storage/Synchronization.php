@@ -37,7 +37,7 @@ class Horde_Kolab_Storage_Synchronization
      *
      * @param Horde_Kolab_Storage_Synchronization $strategy Optional synchronization strategy.
      */
-    public function __construct(Horde_Kolab_Storage_Synchronization $strategy = null)
+    public function __construct(?Horde_Kolab_Storage_Synchronization $strategy = null)
     {
         if ($strategy === null) {
             $this->_strategy = new Horde_Kolab_Storage_Synchronization_OncePerSession();

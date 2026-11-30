@@ -80,7 +80,7 @@ extends Horde_Kolab_Storage_Queriable
      * @return Horde_Kolab_Storage_Folder_Stamp The stamp that can be used for
      *                                          detecting folder changes.
      */
-    public function getStamp(Horde_Kolab_Storage_Folder_Stamp $previous = null);
+    public function getStamp(?Horde_Kolab_Storage_Folder_Stamp $previous = null);
 
     /**
      * Create a new object.

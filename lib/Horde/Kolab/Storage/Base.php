@@ -142,7 +142,7 @@ implements Horde_Kolab_Storage
      *                                         folders present in the Kolab
      *                                         backend.
      */
-    public function getList(Horde_Kolab_Storage_Driver $driver = null)
+    public function getList(?Horde_Kolab_Storage_Driver $driver = null)
     {
         if ($driver === null) {
             $driver = $this->_master;

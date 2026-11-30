@@ -113,7 +113,7 @@ implements Horde_Kolab_Storage_Data_Query_Preferences
     {
     }
 
-    public function setLogger(Horde_Log_Logger $logger = null)
+    public function setLogger(?Horde_Log_Logger $logger = null)
     {
 
     }

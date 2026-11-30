@@ -188,7 +188,7 @@ implements Horde_Kolab_Storage_Data, Horde_Kolab_Storage_Data_Query
      * @return Horde_Kolab_Storage_Folder_Stamp The stamp that can be used for
      *                                          detecting folder changes.
      */
-    public function getStamp(Horde_Kolab_Storage_Folder_Stamp $previous = null)
+    public function getStamp(?Horde_Kolab_Storage_Folder_Stamp $previous = null)
     {
         if (empty($previous) || $previous->getToken() === false) {
             $this->_logger->debug('[KOLAB_STORAGE] Fetching stamp without token.');

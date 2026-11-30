@@ -52,7 +52,7 @@ extends Horde_Kolab_Storage_QuerySet_Base
      */
     public function __construct(Horde_Kolab_Storage_Factory $factory,
                                 array $params = array(),
-                                Horde_Kolab_Storage_Cache $cache = null)
+                                ?Horde_Kolab_Storage_Cache $cache = null)
     {
         parent::__construct($factory, $params);
         $this->_cache = $cache;

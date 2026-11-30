@@ -82,7 +82,7 @@ implements Horde_Kolab_Storage_Data_Query_History
      *
      * @param Horde_Log_Logger $logger  The logger instance.
      */
-    public function setLogger(Horde_Log_Logger $logger = null)
+    public function setLogger(?Horde_Log_Logger $logger = null)
     {
         if (!is_null($logger)) {
             $this->_logger = $logger;
